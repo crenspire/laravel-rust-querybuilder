@@ -52,7 +52,7 @@
 //! | `QUERYBUILDER_IGNORE_INVALID_FIELDS` | `false` | Skip unknown fields |
 //! | `QUERYBUILDER_IGNORE_INVALID_PAGINATION` | `false` | Use the default page size for an invalid `per_page` |
 //!
-//! The package targets Laravel Rust 0.3, which is in beta, and may need changes when the framework
+//! The package targets Laravel Rust 0.4, which is in beta, and may need changes when the framework
 //! releases breaking changes.
 
 #![warn(missing_docs)]
